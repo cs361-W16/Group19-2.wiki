@@ -1,0 +1,1 @@
+We used CSS to implement the view from our paper prototype; we also used HTML/JavaScript to implement the error state. In our opinion, the blank state is the game with a singular, initial round of cards dealt, as otherwise the player would not see anything at all.
