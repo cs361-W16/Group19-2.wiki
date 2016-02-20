@@ -8,6 +8,6 @@ E - Estimable - It must be completed within 2 weeks
 S - Small - It has a small scope, in terms  of code and time  management
 T - Testable - It can be tested via the user confirmation, code coverage and travis
 
-Conversation: 
+Conversation: making sure the cards look right,  play by the rules, the user is satisfied, maybe they would like to add a french deck/or an international collection - incorporating their changes/requests
 
 Confirmation: Play the two different spanish/english games and make sure it meets user expectations and follows the rules.
